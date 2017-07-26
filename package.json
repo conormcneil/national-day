@@ -1,0 +1,25 @@
+{
+  "name": "national-day",
+  "version": "0.0.1",
+  "description": "A command-line tool for finding out what National Day it is.",
+  "main": "day.js",
+  "scripts": {
+    "test": "test"
+  },
+  "keywords": [
+    "national-day",
+    "national",
+    "day"
+  ],
+  "author": "Conor Kingston",
+  "license": "ISC",
+  "bin": {
+    "national-day": "./day.js",
+    "nd": "./day.js"
+  },
+  "dependencies": {
+    "co": "^4.6.0",
+    "co-prompt": "^1.0.0",
+    "commander": "^2.11.0"
+  }
+}

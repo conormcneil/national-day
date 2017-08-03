@@ -1,6 +1,6 @@
 {
     "name": "national-day",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "description": "A command-line tool for finding out what National Day it is.",
     "main": "day.js",
     "scripts": {

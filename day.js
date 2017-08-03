@@ -11,7 +11,7 @@ if (nd.length > 1) {
     // log all days on each new line
     console.log('Today is:');
     for (var i = 0; i < nd.length; i++) {
-        console.log('+ ' + nd[i]);
+        console.log('    + ' + nd[i]);
     };
 } else {
     // log just one day
